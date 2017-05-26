@@ -20,7 +20,7 @@ the `state.2`, then to `state.3`, and then loop back to `state.1`.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/charm%20chain%20states.png" />
+src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/charm%20chain%20states.png" />
   <figcaption>Charm design pattern: chain states</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ shows state transitions in **Message** column which is set by
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/charm%20chained%20states%20screencast.gif" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/charm%20chained%20states%20screencast.gif" />
   <figcaption>Charm chain states screencast</figcaption>
 </figure>
 

@@ -26,7 +26,7 @@ a relation, if defined, must be one of the two types:
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20control%20modeling.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20control%20modeling.png" />
   <figcaption>Juju control modeling</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ its logic is following the [reactive pattern][10].
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/juju%20charm%20layers.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20charm%20layers.png" />
     <figcaption>Juju charm layers</figcaption>
 </figure>
 
@@ -128,9 +128,9 @@ will read from the providing side of configurations needed to make the
 connection.
 
 <figure class="row">
-<img class="img-responsive center-block"
-src="/images/charm%20relation%20and%20interface.png" />
-<figcaption>Charm relation and interface</figcaption>
+  <img class="img-responsive center-block"
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/charm%20relation%20and%20interface.png" />
+  <figcaption>Charm relation and interface</figcaption>
 </figure>
 
 ### Communication scope
