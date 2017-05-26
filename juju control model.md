@@ -22,7 +22,7 @@ an outer enclosure which can have multiple of its inner enclosures,
 eg. a bundle can have N charms.
 
 <figure>
-  <img src="/images/juju%20control%20modeling.png"
+  <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20control%20modeling.png"
        class="center-block img-responsive" />
   <figcaption>Juju control models</figcaption>
 </figure>

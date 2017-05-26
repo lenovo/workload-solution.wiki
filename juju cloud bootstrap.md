@@ -23,7 +23,7 @@ particuarly useful for development and troubleshooting.
 
 <figure class="row">
     <img class="img-responsive center-block"
-         src="/images/juju%20bootstrap.gif" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20bootstrap.gif" />
     <figcaption>Screencast of juju bootstraping a cloud environment</figcaption>
 </figure>
 
@@ -75,7 +75,7 @@ process.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20cloud%20and%20provider.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20cloud%20and%20provider.png" />
     <figcaption>Juju cloud abstraction</figcaption>
 </figure>
 
@@ -149,7 +149,7 @@ followings:
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20bootstrap%20overview.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20bootstrap%20overview.png" />
     <figcaption>Juju bootstrap framework</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ process located in `juju.juju.environs.Bootstrap` function.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20bootstrap%20process.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20bootstrap%20process.png" />
     <figcaption>Juju bootstrap framework</figcaption>
 </figure>
 
@@ -227,7 +227,7 @@ Juju.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20common%20BootstrapInstance.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20common%20BootstrapInstance.png" />
     <figcaption>"common" provider's BootstrapInstance function</figcaption>
 </figure>
 
@@ -480,7 +480,7 @@ However, we are separating it here for discussion purpose.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="/images/juju%20common%20BootstrapInstance%20finalizer%20func.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/juju%20common%20BootstrapInstance%20finalizer%20func.png" />
     <figcaption>"common" provider's BootstrapInstance finalizer function</figcaption>
 </figure>
 

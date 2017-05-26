@@ -205,6 +205,6 @@ See the process in action:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/vanilla%20charm%20deploy.gif" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/vanilla%20charm%20deploy.gif" />
     <figcaption>Screencast showing deploying a Vanilla charm</figcaption>
 </figure>
