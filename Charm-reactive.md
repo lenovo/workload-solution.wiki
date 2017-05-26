@@ -16,7 +16,7 @@ to run.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="https://github.com/lenovo/workload-solution/blob/master/images/charm%20hooks.png" />
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/charm%20hooks.png" />
   <figcaption>Sequence of charm hooks</figcaption>
 </figure>
 
