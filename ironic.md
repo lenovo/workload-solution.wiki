@@ -38,7 +38,7 @@ to show what "managing baremetal" is actually doing.
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/ironic_design.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/ironic_design.png" />
     <figcaption>Ironic design (<a href="https://access.redhat.com/documentation/en-us/red_hat_openstack_platform/9/html-single/architecture_guide/#comp-ironic">source</a>)</figcaption>
 </figure>
 
@@ -57,7 +57,7 @@ Since it stores meta data in a DB, let's take a look at its DB schema:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/ironic_db_er.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/ironic_db_er.png" />
     <figcaption>Ironic ER diagram</figcaption>
 </figure>
 
@@ -122,9 +122,9 @@ record in Ironic DB. Run `openstack baremetal node show [node_uuid]`
 displays details of a node.
 
 <figure class="row">
-    <img class="img-responsive center-block"
-    src="/images/ironic_node_show.png" />
-    <figcaption>Details of a provisioned node</figcaption>
+  <img class="img-responsive center-block"
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/ironic_node_show.png" />
+  <figcaption>Details of a provisioned node</figcaption>
 </figure>
 
 1. `name` (<font color="red">required</font>): well, a name.
@@ -296,9 +296,9 @@ hearbeat payload is a callback URL, so apparently IPA also exposes a HTTP servic
 that Ironic conductor can use for commands.
 
 <figure class="row">
-    <img class="img-responsive center-block"
-    src="/images/ironic_ipa_sequence.png" />
-    <figcaption>Ironic Python Agent (IPA) sequence diagram</figcaption>
+  <img class="img-responsive center-block"
+       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/ironic_ipa_sequence.png" />
+  <figcaption>Ironic Python Agent (IPA) sequence diagram</figcaption>
 </figure>
 
 Quoting from the [Rackspace OnMetal blog][32]:
@@ -320,8 +320,8 @@ Source by [devananda github][18].
 [18]: https://github.com/devananda/talks/tree/master/images
 
 <figure class="row">
-    <img class="img-responsive center-block"
-    src="https://github.com/devananda/talks/blob/master/images/deploy_with_agent.png?raw=true" />
+  <img class="img-responsive center-block"
+       src="https://github.com/devananda/talks/blob/master/images/deploy_with_agent.png?raw=true" />
     <figcaption>Ironic deploy &mdash; Agent</figcaption>
 </figure>
 
@@ -426,11 +426,11 @@ Source by [devananda github][18].
 [18]: https://github.com/devananda/talks/tree/master/images
 
 <figure class="row">
-    <img class="img-responsive center-block"
-    src="https://github.com/devananda/talks/blob/master/images/pxe-deploy-1.png?raw=true" />
-    <img class="img-responsive center-block"
-    src="https://github.com/devananda/talks/blob/master/images/pxe-deploy-2.png?raw=true" />
-    <figcaption>Ironic deploy &mdash; PXE</figcaption>
+  <img class="img-responsive center-block"
+       src="https://github.com/devananda/talks/blob/master/images/pxe-deploy-1.png?raw=true" />
+  <img class="img-responsive center-block"
+       src="https://github.com/devananda/talks/blob/master/images/pxe-deploy-2.png?raw=true" />
+  <figcaption>Ironic deploy &mdash; PXE</figcaption>
 </figure>
 
 # Using NOVA API to create an instance
