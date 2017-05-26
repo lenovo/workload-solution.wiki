@@ -52,7 +52,7 @@ There will be two VMs and one internal network, `intnet1`.
    live together with its managed nodes (I call them targets).
 
 <figure class="row">
-  <img src="/images/maas_networking_topology.png"
+  <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas_networking_topology.png"
        class="center-block img-responsive" />
   <figcaption>MAAS Virtualbox lab networking topology</figcaption>
 </figure>
@@ -123,7 +123,7 @@ name `intnet1`.
   the password.
 
     <figure class="row">
-      <img src="/images/maas%20ssh%20key.png"
+      <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas%20ssh%20key.png"
            class="center-block img-responsive" />
       <figcaption>MAAS upload SSH key</figcaption>
     </figure>
@@ -135,7 +135,7 @@ name `intnet1`.
     server, in our case, `192.168.8.1`!
 
     <figure class="row">
-      <img src="/images/maas%20default%20gateway.png"
+      <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas%20default%20gateway.png"
            class="center-block img-responsive" />
       <figcaption>MAAS default gateway</figcaption>
     </figure>
@@ -228,9 +228,9 @@ MAAS admin web is the tool to use for this configuration.
    the `VLAN` &larr; this is how you can turn on DHCP on a subnet:
 
     <figure class="row">
-      <img src="/images/maas_vlan_config.png"
+      <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas_vlan_config.png"
            class="center-block img-responsive" />
-      <img src="/images/maas_subnet_config.png"
+      <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas_subnet_config.png"
            class="center-block img-responsive" />    
       <figcaption>MAAS  DHCP config</figcaption>
     </figure>
@@ -241,7 +241,7 @@ MAAS admin web is the tool to use for this configuration.
    subnet.
 
     <figure class="row">
-      <img src="/images/maas_dhcp_config.png"
+      <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas_dhcp_config.png"
            class="center-block img-responsive" />
       <figcaption>MAAS admin DHCP config</figcaption>
     </figure>

@@ -39,7 +39,7 @@ itself down at the end of the boot.
 MAAS target goes through a life cycel as shown below:
 
 <figure class="row">
-  <img src="/images/maas_target_life_cycle.png"
+  <img src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas_target_life_cycle.png"
        class="center-block img-responsive" />
   <figcaption>MAAS target node life cycle</figcaption>
 </figure>

@@ -43,7 +43,7 @@ remains valid.
    
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/baremetal%20lifecycle.png" />
+    src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/baremetal%20lifecycle.png" />
     <figcaption>General baremetal life cycle</figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ into the following subject domains for discussion purpose:
 <div class="my-multicol-2">
 <figure class="col s12">
     <img class="img-responsive center-block"
-    src="/images/maas%20minimum%20setup.png" />
+    src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/maas%20minimum%20setup.png" />
     <figcaption>MAAS minimal setup</figcaption>
 </figure>
 <figure class="col s12">
     <img class="img-responsive center-block"
-    src="/images/ironic%20minimal%20setup.png" />
+    src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/ironic%20minimal%20setup.png" />
     <figcaption>Ironic minimal setup</figcaption>
 </figure>
 </div>
