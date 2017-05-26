@@ -1,3 +1,9 @@
+Title: Charm Reactive
+Date: 2017-04-24 14:00
+Tags: juju charm
+Slug: juju charm reactive
+Author: Feng Xia
+
 > <span class="myhighlight">Copyright @ Lenovo US</span>
 
 In this article we will study charm's [reactive][1] framework to get a
@@ -16,7 +22,7 @@ to run.
 
 <figure class="row">
   <img class="img-responsive center-block"
-       src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/charm%20hooks.png" />
+       src="/images/charm%20hooks.png" />
   <figcaption>Sequence of charm hooks</figcaption>
 </figure>
 
