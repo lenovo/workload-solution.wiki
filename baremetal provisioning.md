@@ -28,7 +28,7 @@ In the simplest term, one needs to answer these three questions:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/baremetal%20provisioning%20intro.png" />
+    src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/baremetal%20provisioning%20intro.png" />
     <figcaption>Minimal setup for baremetal provisioning</figcaption>
 </figure>
 
@@ -66,7 +66,7 @@ From its [spec][5], we can derive a sequence diagram shown below:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/bootp%20sequence.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/bootp%20sequence.png" />
     <figcaption>BOOTP sequence diagram</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ format of a BOOTP data packet. This same format in both directions.
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/bootp%20packet%20format.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/bootp%20packet%20format.png" />
     <figcaption>BOOTP data packet</figcaption>
 </figure>
 
@@ -90,7 +90,7 @@ used. Below shows a simplified DHCP cycles ([source][6]):
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/dhcp%20sequence.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/dhcp%20sequence.png" />
     <figcaption>Simplified DHCP sequence diagram</figcaption>
 </figure>
 
@@ -102,11 +102,12 @@ which file to download. Next, it needs to contact a _file server_
 to get the file. Here comes TFTP.
 
 [TFTP][4] is a very simple protocol used to transfer files.  It is
-from this that its name comes, Trivial File Transfer Protocol or
-TFTP.  Each nonterminal packet is acknowledged separately. It has been implemented
-   on top of the Internet User Datagram protocol (UDP or Datagram)
-   so it may be used to move files between machines on different
-   networks implementing UDP. 
+from this that its name comes, Trivial File Transfer Protocol or TFTP.
+Each nonterminal packet is acknowledged separately. It has been
+implemented on top of the Internet User Datagram protocol (UDP or
+Datagram) so it may be used to move files between machines on
+different networks implementing UDP.
+
 [4]: https://tools.ietf.org/html/rfc1350
 
 The only thing it can do is read and write files (or mail) from/to a
@@ -116,10 +117,9 @@ are currently supported: ASCII (8-bit) and octet (raw 8-bit bytes).
 _message_ but it is obsoleted.
 
 Between client and server, everything is transported as a _data
-packet_, and each data packet includes a `op code` which
-indicates the meaning of this packet as well as the rest of 
-data structure. 
-The [spec][4] has nice illustration of the data formats so I'll copy &
+packet_, and each data packet includes a `op code` which indicates the
+meaning of this packet as well as the rest of data structure.  The
+[spec][4] has nice illustration of the data formats so I'll copy &
 paste them here for reference:
 
 TFTP data packet formats:
@@ -198,7 +198,7 @@ where the values of fields are:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/tftp%20sequence.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/tftp%20sequence.png" />
     <figcaption>TFTP sequence diagram</figcaption>
 </figure>
 
@@ -255,7 +255,7 @@ services to make a PXE working:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/pxe%20boot%20sequence.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/pxe%20boot%20sequence.png" />
     <figcaption>PXE boot sequence diagram</figcaption>
 </figure>
 
@@ -321,6 +321,7 @@ coded as a DHCPREQUEST and now contains the following:
 <font color="#d52349">Step 6.</font>
 The Boot Server unicasts a DHCPACK packet back to the client on the client source port.
 This reply packet contains:
+
 1. Boot file name.
 2. MTFTP1 configuration parameters.
 3. Any other options the NBP requires before it can be successfully executed.
@@ -379,6 +380,7 @@ The BIOS maintains an ``IPL Table`` listing all of the possible IPL
 sources.
 In the 1996 [BBS Specification][2],
 boot devices are categorized into:
+
 [2]: http://www.scs.stanford.edu/05au-cs240c/lab/specsbbs101.pdf
 
 1. **BIOS Aware IPL Devices (BAID)**: have all the code necessary to perform
@@ -417,7 +419,7 @@ architecture.
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/pxe%20option%20rom%20split%20architecture.png" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/pxe%20option%20rom%20split%20architecture.png" />
     <figcaption>PXE Option ROM split architecture</figcaption>
 </figure>
 
@@ -457,7 +459,7 @@ from BIOS to a PXE:
 
 <figure class="row">
     <img class="img-responsive center-block"
-    src="/images/pxe%20IPL.svg" />
+         src="http://fengxia.co.s3-website-us-east-1.amazonaws.com/images/pxe%20IPL.svg" />
     <figcaption>PXE IPL (from power on to PXE)</figcaption>
 </figure>
 
