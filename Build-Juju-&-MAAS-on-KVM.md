@@ -21,6 +21,7 @@ Edit --> Conection Details --> Virtual Networks --> add button on the below.
 </pre>
 after this, it will show you a page has 4 steps to config the network you want to create.
 <pre>
+usage of these 4 steps
 step1:name of the network
 step2:IPv4 network segment
 step3:IPv6 page
