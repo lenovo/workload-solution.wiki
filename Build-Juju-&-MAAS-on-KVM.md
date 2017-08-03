@@ -12,4 +12,6 @@ after finished install KVM you need create a network。
 
 `virt-manager`
 
+on the console you need to click by the sequence below
 
+`Edit --> Conection Details --> Virtual Networks --> add button on the below.`
