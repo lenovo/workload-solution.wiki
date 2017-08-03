@@ -17,7 +17,7 @@ on the virt manager console you need to click by the sequence below
 `Edit --> Conection Details --> Virtual Networks --> add button on the below.`
 
 after this, it will show you a page to config the network you want to create.
-<prev>
+<pref>
 it will show you 4 steps.
 step1:name
 step2:IPv4 network segment
@@ -29,4 +29,4 @@ step1: any name you like, e.g.: 'maas-nat'
 step2: enable IPV4, set it with the value haven't used by other network. e.g.: 192.168.100.0/24 and disable the DHCPv4. and disable the Static Route Definition 
 step3: just leave it 
 step4: enable Forwarding to phtysical, choose the Destination with the device which can real connect to the internet. and set the Mode with "NAT"
-</prev>
+</pref>
