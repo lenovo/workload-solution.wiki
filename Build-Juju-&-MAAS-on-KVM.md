@@ -33,16 +33,19 @@ step2: enable IPV4, set it with the value haven't used by other network. e.g.: 1
 step3: just leave it 
 step4: enable Forwarding to phtysical, choose the Destination with the device which can real connect to the internet. and set the Mode with "NAT"
 then click Finish
-<pre>
+</pre>
 
 ## setp 3:create machine for juju maas and baremetal node
 now you can use the shell script to create these machines.
 in these shell. you may need change these 2 parameters on you env.
+
 <pre>
 iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
 pool_path="/mnt/sdd/"
 </pre>
+
 shell for juju
+
 <pre>
 #!/bin/bash
 
