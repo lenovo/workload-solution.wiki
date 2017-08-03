@@ -47,7 +47,8 @@ iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
 pool_path="/mnt/sdd/"
 </pre>
 
-shell for juju
+
+shell for juju:
 <pre>
 #!/bin/bash
 
@@ -70,7 +71,9 @@ virt-install \
   --network network='maas-nat',model=virtio \
   --noautoconsole
 </pre>
-shell for maas
+
+
+shell for maas:
 <pre>
 #!/bin/bash
 
@@ -93,7 +96,9 @@ virt-install \
   --network network='maas-nat',model=virtio \
   --noautoconsole
 </pre>
-shell for baremetal
+
+
+shell for baremetal:
 <pre>
 #!/bin/bash
 
