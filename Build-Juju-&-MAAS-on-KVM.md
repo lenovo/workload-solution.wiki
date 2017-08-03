@@ -20,14 +20,16 @@ on the virt manager console you need to click by the sequence below
 Edit --> Conection Details --> Virtual Networks --> add button on the below.
 </pre>
 after this, it will show you a page has 4 steps to config the network you want to create.
+
+usage of these 4 steps:
 <pre>
-usage of these 4 steps
 step1:name of the network
 step2:IPv4 network segment
 step3:IPv6 page
 step4:connection with physical network.
-
+</pre>
 this is what we should do below:
+<pre>
 step1: any name you like, e.g.: 'maas-nat'
 step2: enable IPV4, set it with the value haven't used by other network. e.g.: 192.168.100.0/24 and disable the DHCPv4. and disable the Static Route Definition 
 step3: just leave it 
