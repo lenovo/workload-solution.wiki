@@ -40,7 +40,9 @@ now you can use the shell script to create these machines.
 in these shell. you may need change these 2 parameters on you env.
 
 <pre>
+#thes is the OS image you need provide.
 iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
+#this is the path you want to store you Virtual Machine
 pool_path="/mnt/sdd/"
 </pre>
 
