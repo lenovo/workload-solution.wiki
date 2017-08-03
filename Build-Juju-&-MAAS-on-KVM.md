@@ -5,17 +5,20 @@ operation of this page is all exec by root.
 Asume you have a physical server with CentOS7.
 Here is the commands you can install KVM on your host.
 
-`yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer`
+<pre>
+yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
+</pre>
 
 ## setp 2:config the network of KVM
 after finished install KVM you need create a network。
-
-`virt-manager`
-
+<pre>
+virt-manager
+</pre>
 on the virt manager console you need to click by the sequence below
 
-`Edit --> Conection Details --> Virtual Networks --> add button on the below.`
-
+<pre>
+Edit --> Conection Details --> Virtual Networks --> add button on the below.
+</pre>
 after this, it will show you a page has 4 steps to config the network you want to create.
 <pre>
 step1:name of the network
