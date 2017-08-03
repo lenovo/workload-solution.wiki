@@ -141,6 +141,8 @@ sudo chsh -s /bin/bash maas
 sudo su - maas
 ssh-keygen -f ~/.ssh/id_rsa -N ''
 
+#this is create a user used to login the UI.
+#you can open the UI with http://localhost:5240/MAAS
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
