@@ -11,7 +11,7 @@ Here is the commands you can install KVM on your host.
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
 
-## setp 2:Create & config the network of KVM
+## setp 2:Create & config the network on KVM
 after finished install KVM you need create a network。
 <pre>
 virt-manager
