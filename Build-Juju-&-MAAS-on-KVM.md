@@ -1,5 +1,7 @@
 # JUJU & MAAS on KVM
-operation of this page is all exec by root.
+operation of this page is all executed by root.
+
+
 
 ## step 1: Install KVM
 Asume you have a physical server with CentOS7.
