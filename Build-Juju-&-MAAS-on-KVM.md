@@ -34,3 +34,29 @@ step3: just leave it
 step4: enable Forwarding to phtysical, choose the Destination with the device which can real connect to the internet. and set the Mode with "NAT"
 then click Finish
 </pre>
+
+## setp 2:create machine for juju maas and baremetal node
+now you can 
+<pre>
+#!/bin/bash
+
+iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
+pool_path="/mnt/sdd/"
+
+
+vm_name="juju-machine1604"
+vcpus=4
+memory=4096
+disk_size=256
+
+virt-install \
+  --name $vm_name \
+  --vcpus $vcpus \
+  --cpu host-passthrough \
+  --memory $memory \
+  --cdrom "$iso_image" \
+  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
+  --network network='maas-nat',model=virtio \
+  --noautoconsole
+</pre>
+
