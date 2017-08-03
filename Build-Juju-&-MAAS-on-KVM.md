@@ -131,8 +131,22 @@ done
 </pre>
 
 ## setp 4:install MAAS
+on maas machine.
+<pre>
+apt-get udpate
+apt-get install -y maas
+apt-get install -y libvirt-bin
 
+sudo chsh -s /bin/bash maas
+sudo su - maas
+ssh-keygen -f ~/.ssh/id_rsa -N ''
+
+maas createadmin --username=admin --email=admin@example.com
+
+</pre>
 ## setp 4:install Juju
-
+<pre>
+</pre>
 ## setp 4:connect Juju & MAAS
-
+<pre>
+</pre>
