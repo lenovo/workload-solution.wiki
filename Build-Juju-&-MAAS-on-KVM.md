@@ -146,9 +146,12 @@ ssh-keygen -f ~/.ssh/id_rsa -N ''
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
-## setp 4:install Juju
+## setp 5:install Juju
 <pre>
 </pre>
-## setp 4:connect Juju & MAAS
+## setp 6:connect Juju & MAAS
 <pre>
 </pre>
+
+TBD about step 4 step5 step6 
+or you can ref https://my.oschina.net/u/2328235/blog/1490498
