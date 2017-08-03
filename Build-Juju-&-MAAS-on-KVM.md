@@ -28,7 +28,7 @@ step2:IPv4 network segment
 step3:IPv6 page
 step4:connection with physical network.
 </pre>
-this is what we should do below:
+this is what we should do:
 <pre>
 step1: any name you like, e.g.: 'maas-nat'
 step2: enable IPV4, set it with the value haven't used by other network. e.g.: 192.168.100.0/24 and disable the DHCPv4. and disable the Static Route Definition 
