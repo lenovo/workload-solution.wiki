@@ -45,7 +45,6 @@ pool_path="/mnt/sdd/"
 </pre>
 
 shell for juju
-
 <pre>
 #!/bin/bash
 
@@ -68,4 +67,9 @@ virt-install \
   --network network='maas-nat',model=virtio \
   --noautoconsole
 </pre>
-
+shell for maas
+<pre>
+</pre>
+shell for baremetal
+<pre>
+</pre>
