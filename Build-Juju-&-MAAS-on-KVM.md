@@ -155,3 +155,5 @@ maas createadmin --username=admin --email=admin@example.com
 
 TBD about step 4 step5 step6 
 or you can ref https://my.oschina.net/u/2328235/blog/1490498
+I'ill finish it later.
+
