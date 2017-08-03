@@ -69,7 +69,51 @@ virt-install \
 </pre>
 shell for maas
 <pre>
+#!/bin/bash
+
+iso_image="/mnt/sdb/iso/ubuntu-16.10-desktop-amd64.iso"
+pool_path="/mnt/sdb/KVM/libvirt"
+
+
+vm_name="maas-machine1610"
+vcpus=4
+memory=4096
+disk_size=256
+
+virt-install \
+  --name $vm_name \
+  --vcpus $vcpus \
+  --cpu host-passthrough \
+  --memory $memory \
+  --cdrom "$iso_image" \
+  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
+  --network network='maas-nat',model=virtio \
+  --noautoconsole
 </pre>
 shell for baremetal
 <pre>
+#!/bin/bash
+
+pool_path="/mnt/sdd/"
+
+vm_name="maas-node"
+vcpus=2
+memory=4096
+disk_size=256
+
+
+for i in $(seq 0 1 9)
+do
+        virt-install \
+                --name $vm_name$i \
+                --vcpus $vcpus \
+                --cpu host-passthrough \
+                --memory $memory \
+                --pxe\
+                --boot hd \
+                --disk path=${pool_path}/${vm_name}$i.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
+                --network network='maas-nat',model=virtio \
+                --noautoconsole
+        sleep 3
+done
 </pre>
