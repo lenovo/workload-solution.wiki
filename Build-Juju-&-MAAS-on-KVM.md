@@ -127,3 +127,10 @@ do
         sleep 3
 done
 </pre>
+
+## setp 4:install MAAS
+
+## setp 4:install Juju
+
+## setp 4:connect Juju & MAAS
+
