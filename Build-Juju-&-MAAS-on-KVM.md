@@ -1,7 +1,7 @@
 # JUJU & MAAS on KVM
 operation of this page is all exec by root.
 
-## step 1: install KVM
+## step 1: Install KVM
 Asume you have a physical server with CentOS7.
 Here is the commands you can install KVM on your host.
 
@@ -9,7 +9,7 @@ Here is the commands you can install KVM on your host.
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
 
-## setp 2:config the network of KVM
+## setp 2:Create & config the network of KVM
 after finished install KVM you need create a network。
 <pre>
 virt-manager
@@ -37,7 +37,7 @@ step4: enable Forwarding to phtysical, choose the Destination with the device wh
 then click Finish
 </pre>
 
-## setp 3:create machine for juju maas and baremetal node
+## setp 3:Create machine for juju maas and baremetal node
 now you can use the shell script to create these machines.
 in these shell. you may need change these 2 parameters on you env.
 
