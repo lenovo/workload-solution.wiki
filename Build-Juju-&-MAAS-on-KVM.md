@@ -16,10 +16,9 @@ on the virt manager console you need to click by the sequence below
 
 `Edit --> Conection Details --> Virtual Networks --> add button on the below.`
 
-after this, it will show you a page to config the network you want to create.
+after this, it will show you a page has 4 steps to config the network you want to create.
 <pre>
-it will show you 4 steps.
-step1:name
+step1:name of the network
 step2:IPv4 network segment
 step3:IPv6 page
 step4:connection with physical network.
