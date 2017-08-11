@@ -170,7 +170,9 @@ do
         sleep 3
 done
 </pre>
+<p>this script may not be able to enable the bootorder with PXE first. if that happened, you should make it manual</p>
 
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/boot_order.PNG)
 <p>.</p>
 <p>.</p>
 
