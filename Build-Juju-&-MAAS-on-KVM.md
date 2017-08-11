@@ -192,8 +192,8 @@ apt-get udpate
 apt-get install -y maas
 apt-get install -y libvirt-bin
 
-sudo chsh -s /bin/bash maas
-sudo su - maas
+chsh -s /bin/bash maas
+su - maas
 ssh-keygen -f ~/.ssh/id_rsa -N ''
 
 #create a user for maas.
@@ -254,7 +254,7 @@ qemu+ssh://root@192.168.37.1/system
 <pre>
 </pre>
 
-<p>TBD about step 4 step5 step6 </p>
+<p>TBD about step5 step6 </p>
 
 <p>or you can ref https://my.oschina.net/u/2328235/blog/1490498</p>
 
