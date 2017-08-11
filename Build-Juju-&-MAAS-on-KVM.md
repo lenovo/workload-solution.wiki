@@ -25,6 +25,8 @@ yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-cli
 virt-manager
 </pre>
 
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/virt-manager_console.PNG)
+
 <p>.</p>
 <p>.</p>
 
