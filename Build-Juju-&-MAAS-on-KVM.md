@@ -10,6 +10,10 @@
 <pre>
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
+<p>after finished install you can open the virt manager console with command below:</p>
+<pre>
+virt-manager
+</pre>
 
 
 
@@ -24,13 +28,9 @@ yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-cli
 
 ![network topology](https://github.com/lenovo/workload-solution/blob/master/juju_maas/network_topology.png)
 
-<p>after finished install KVM you need create a network.</p>
 
-<pre>
-virt-manager
-</pre>
+<p>on the virt manager console you need to click by the sequence below</p>
 
-on the virt manager console you need to click by the sequence below
 <pre>
 Edit --> Conection Details --> Virtual Networks --> add button on the below.
 </pre>
