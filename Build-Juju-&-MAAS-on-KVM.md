@@ -21,6 +21,8 @@ on the virt manager console you need to click by the sequence below
 <pre>
 Edit --> Conection Details --> Virtual Networks --> add button on the below.
 </pre>
+![](https://github.com/yqnt418/ref_file/blob/master/juju_maas/create_network.png)
+
 after this, it will show you a page has 4 steps to config the network you want to create.
 
 usage of these 4 steps:
