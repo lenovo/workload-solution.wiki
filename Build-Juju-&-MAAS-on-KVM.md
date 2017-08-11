@@ -96,7 +96,7 @@ pool_path="/mnt/sdd/"
 </pre>
 
 
-shell for juju:
+<p>shell for juju:</p>
 <pre>
 #!/bin/bash
 iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
@@ -120,11 +120,11 @@ virt-install \
 </pre>
 
 
-shell for maas:
+<p>shell for maas:</p>
 <pre>
 #!/bin/bash
-iso_image="/mnt/sdb/iso/ubuntu-16.10-desktop-amd64.iso"
-pool_path="/mnt/sdb/KVM/libvirt"
+iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
+pool_path="/mnt/sdd/"
 
 vm_name="maas-machine1610"
 vcpus=4
@@ -143,7 +143,7 @@ virt-install \
 </pre>
 
 
-shell for baremetal:
+<p>shell for baremetal:</p>
 <pre>
 #!/bin/bash
 pool_path="/mnt/sdd/"
