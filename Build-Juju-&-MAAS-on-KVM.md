@@ -216,6 +216,11 @@ qemu+ssh://root@192.168.37.1/system
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/commission.png)
 
+<p>when the commission is finish, the state of these node will change into "ready"</p>
+<p>now you can deploy it with the OS you like.And it is alse ready to be used by juju.</p>
+
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/deploy.png)
+
 <p>.</p>
 <p>.</p>
 
