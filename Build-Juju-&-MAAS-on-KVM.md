@@ -1,11 +1,11 @@
 # JUJU & MAAS on KVM
-operation of this page is all executed by root.
-
-
+<b>operation on this page is all executed by root.</b>
+<p>.</p>
+<p>.</p>
 
 ## step 1: Install KVM
-Asume you have a physical server with CentOS7.
-Here is the commands you can install KVM on your host.
+<p>Asume you have a physical server with CentOS7.</p>
+<p>Here is the commands you can install KVM on your host.</p>
 
 <pre>
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
@@ -14,11 +14,18 @@ yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-cli
 
 
 
-## setp 2:Create & config the network on KVM
-after finished install KVM you need create a network。
+<p>.</p>
+<p>.</p>
 
-here is the topoloygy of the network.
+## setp 2:Create & config the network on KVM
+<p>you have to create a network for maas.and the network has to be able to access the internet.</p>
+<p>so, the most simple network is to povide one with NAT type.</p>
+<p>here is the topoloygy of the network.</p>
+
 ![network topology](https://github.com/lenovo/workload-solution/blob/master/juju_maas/network_topology.png)
+
+<p>after finished install KVM you need create a network.</p>
+
 <pre>
 virt-manager
 </pre>
@@ -50,6 +57,8 @@ then click Finish
 
 
 
+<p>.</p>
+<p>.</p>
 
 ## setp 3:Create machine for juju maas and baremetal node
 now you can use the shell script to create these machines.
@@ -144,6 +153,9 @@ done
 
 
 
+<p>.</p>
+<p>.</p>
+
 ## setp 4:install MAAS
 on maas machine.
 <pre>
@@ -164,12 +176,16 @@ maas createadmin --username=admin --email=admin@example.com
 
 
 
+<p>.</p>
+<p>.</p>
 
 ## setp 5:install Juju
 <pre>
 </pre>
 
 
+<p>.</p>
+<p>.</p>
 
 ## setp 6:connect Juju & MAAS
 <pre>
