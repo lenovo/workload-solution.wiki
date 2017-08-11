@@ -53,7 +53,9 @@ Edit --> Conection Details --> Virtual Networks --> add button on the below.
 
 <p>after this, it will show you a page has 4 steps to config the network you want to create.</p>
 
-usage of these 4 steps:
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/config_network_step1-4.PNG)
+
+<p>usage of these 4 steps:</p>
 <pre>
 step1:name of the network
 step2:IPv4 network segment
