@@ -88,10 +88,10 @@ then click Finish
 <p>in these shell. you may need change these 2 parameters on you env.</p>
 
 <pre>
-#thes is the OS image you need provide.
+#the path of OS image you need provide.
 iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
 
-#this is the path you want to store you Virtual Machine
+#the path you want to store you Virtual Machine
 pool_path="/mnt/sdd/"
 </pre>
 
@@ -106,7 +106,7 @@ pool_path="/mnt/sdd/"
 vm_name="juju-machine1604"
 vcpus=4
 memory=4096
-disk_size=256
+disk_size=128
 
 virt-install \
   --name $vm_name \
@@ -129,7 +129,7 @@ pool_path="/mnt/sdd/"
 vm_name="maas-machine1610"
 vcpus=4
 memory=4096
-disk_size=256
+disk_size=128
 
 virt-install \
   --name $vm_name \
@@ -151,7 +151,7 @@ pool_path="/mnt/sdd/"
 vm_name="maas-node"
 vcpus=2
 memory=4096
-disk_size=256
+disk_size=40
 
 for i in $(seq 0 1 9)
 do
@@ -192,8 +192,8 @@ sudo chsh -s /bin/bash maas
 sudo su - maas
 ssh-keygen -f ~/.ssh/id_rsa -N ''
 
-#this is create a user used to login the UI.
-#you can open the UI with http://localhost:5240/MAAS
+#create a user for maas.
+#you can login the UI with user on page http://localhost:5240/MAAS
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
