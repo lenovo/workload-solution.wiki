@@ -203,7 +203,14 @@ maas createadmin --username=admin --email=admin@example.com
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/add_chassis.PNG)
 
+<p>the address of the chassis:</p>
+<pre>
 qemu+ssh://root@192.168.37.1/system
+</pre>
+
+<p>now you can see all maas-node on host has been added to maas.</p>
+
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/nodes_page.PNG)
 
 <p>.</p>
 <p>.</p>
