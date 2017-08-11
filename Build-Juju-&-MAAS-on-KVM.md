@@ -198,6 +198,12 @@ maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
 
+<p>after image synced.you can add chassis to manage machines(maas-nodes) on the KVM host</p>
+
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/add_chassis.PNG)
+
+qemu+ssh://root@192.168.37.1/system
+
 <p>.</p>
 <p>.</p>
 
