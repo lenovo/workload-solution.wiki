@@ -113,11 +113,11 @@ disk_size=128
 virt-install \\
   --name $vm_name \\
   --vcpus $vcpus \\
-  --cpu host-passthrough \
-  --memory $memory \
-  --cdrom "$iso_image" \
-  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
-  --network network='maas-nat',model=virtio \
+  --cpu host-passthrough \\
+  --memory $memory \\
+  --cdrom "$iso_image" \\
+  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \\
+  --network network='maas-nat',model=virtio \\
   --noautoconsole
 </pre>
 
@@ -133,14 +133,14 @@ vcpus=4
 memory=4096
 disk_size=128
 
-virt-install \
-  --name $vm_name \
-  --vcpus $vcpus \
-  --cpu host-passthrough \
-  --memory $memory \
-  --cdrom "$iso_image" \
-  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
-  --network network='maas-nat',model=virtio \
+virt-install \\
+  --name $vm_name \\
+  --vcpus $vcpus \\
+  --cpu host-passthrough \\
+  --memory $memory \\
+  --cdrom "$iso_image" \\
+  --disk path=${pool_path}/${vm_name}.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \\
+  --network network='maas-nat',model=virtio \\
   --noautoconsole
 </pre>
 
@@ -157,15 +157,15 @@ disk_size=40
 
 for i in $(seq 0 1 9)
 do
-        virt-install \
-                --name $vm_name$i \
-                --vcpus $vcpus \
-                --cpu host-passthrough \
-                --memory $memory \
-                --pxe\
-                --boot hd \
-                --disk path=${pool_path}/${vm_name}$i.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \
-                --network network='maas-nat',model=virtio \
+        virt-install \\
+                --name $vm_name$i \\
+                --vcpus $vcpus \\
+                --cpu host-passthrough \\
+                --memory $memory \\
+                --pxe\\
+                --boot hd \\
+                --disk path=${pool_path}/${vm_name}$i.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \\
+                --network network='maas-nat',model=virtio \\
                 --noautoconsole
         sleep 3
 done
