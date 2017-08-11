@@ -3,6 +3,16 @@
 <p>.</p>
 <p>.</p>
 
+
+
+
+
+
+
+
+
+
+
 ## step 1: Install KVM
 <p>Asume you have a physical server with CentOS7.</p>
 <p>Here is the commands you can install KVM on your host.</p>
@@ -15,11 +25,16 @@ yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-cli
 virt-manager
 </pre>
 
-
-
-
 <p>.</p>
 <p>.</p>
+
+
+
+
+
+
+
+
 
 ## setp 2:Create & config the network on KVM
 <p>you have to create a network for maas.and the network has to be able to access the internet.</p>
@@ -36,7 +51,7 @@ Edit --> Conection Details --> Virtual Networks --> add button on the below.
 </pre>
 ![step of create network](https://github.com/lenovo/workload-solution/blob/master/juju_maas/create_network.png)
 
-after this, it will show you a page has 4 steps to config the network you want to create.
+<p>after this, it will show you a page has 4 steps to config the network you want to create.</p>
 
 usage of these 4 steps:
 <pre>
@@ -54,15 +69,21 @@ step4: enable Forwarding to phtysical, choose the Destination with the device wh
 then click Finish
 </pre>
 
-
-
-
 <p>.</p>
 <p>.</p>
+
+
+
+
+
+
+
+
+
 
 ## setp 3:Create machine for juju maas and baremetal node
-now you can use the shell script to create these machines.
-in these shell. you may need change these 2 parameters on you env.
+<p>now you can use the shell script to create these machines.</p>
+<p>in these shell. you may need change these 2 parameters on you env.</p>
 
 <pre>
 #thes is the OS image you need provide.
@@ -76,7 +97,6 @@ pool_path="/mnt/sdd/"
 shell for juju:
 <pre>
 #!/bin/bash
-
 iso_image="/mnt/sdd/iso/ubuntu-16.04.2-desktop-amd64.iso"
 pool_path="/mnt/sdd/"
 
@@ -101,10 +121,8 @@ virt-install \
 shell for maas:
 <pre>
 #!/bin/bash
-
 iso_image="/mnt/sdb/iso/ubuntu-16.10-desktop-amd64.iso"
 pool_path="/mnt/sdb/KVM/libvirt"
-
 
 vm_name="maas-machine1610"
 vcpus=4
@@ -126,7 +144,6 @@ virt-install \
 shell for baremetal:
 <pre>
 #!/bin/bash
-
 pool_path="/mnt/sdd/"
 
 vm_name="maas-node"
@@ -150,11 +167,17 @@ do
 done
 </pre>
 
-
-
-
 <p>.</p>
 <p>.</p>
+
+
+
+
+
+
+
+
+
 
 ## setp 4:install MAAS
 on maas machine.
@@ -173,27 +196,40 @@ maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
 
-
-
-
 <p>.</p>
 <p>.</p>
+
+
+
+
+
+
+
+
+
 
 ## setp 5:install Juju
 <pre>
 </pre>
 
+<p>.</p>
+<p>.</p>
 
-<p>.</p>
-<p>.</p>
+
+
+
+
+
+
+
 
 ## setp 6:connect Juju & MAAS
 <pre>
 </pre>
 
-TBD about step 4 step5 step6 
+<p>TBD about step 4 step5 step6 </p>
 
-or you can ref https://my.oschina.net/u/2328235/blog/1490498
+<p>or you can ref https://my.oschina.net/u/2328235/blog/1490498</p>
 
-I'ill finish it later.
+<p>I'ill finish it later.</p>
 
