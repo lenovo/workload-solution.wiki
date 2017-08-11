@@ -208,15 +208,15 @@ maas createadmin --username=admin --email=admin@example.com
 qemu+ssh://root@192.168.37.1/system
 </pre>
 
-<p>now you can see all maas-node on host has been added to maas.</p>
+<p>now you can see all maas-nodes on host has been added to maas.</p>
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/nodes_page.PNG)
 
-<p>after the maas node added, the the next step is to commission.</p>
+<p>after the maas-nodes added, the the next step is to commission.</p>
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/commission.png)
 
-<p>when the commission is finish, the state of these node will change into "ready"</p>
+<p>when the commission is finished, the state of these nodes will change into "ready"</p>
 <p>now you can deploy it with the OS you like.And it is alse ready to be used by juju.</p>
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/deploy.png)
