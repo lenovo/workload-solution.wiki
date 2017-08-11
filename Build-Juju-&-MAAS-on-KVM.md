@@ -11,8 +11,12 @@ Here is the commands you can install KVM on your host.
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
 
+
+
+
 ## setp 2:Create & config the network on KVM
 after finished install KVM you need create a network。
+
 here is the topoloygy of the network.
 ![network topology](https://github.com/lenovo/workload-solution/blob/master/juju_maas/network_topology.png)
 <pre>
@@ -42,6 +46,10 @@ step3: just leave it
 step4: enable Forwarding to phtysical, choose the Destination with the device which can real connect to the internet. and set the Mode with "NAT"
 then click Finish
 </pre>
+
+
+
+
 
 ## setp 3:Create machine for juju maas and baremetal node
 now you can use the shell script to create these machines.
@@ -117,7 +125,6 @@ vcpus=2
 memory=4096
 disk_size=256
 
-
 for i in $(seq 0 1 9)
 do
         virt-install \
@@ -133,6 +140,9 @@ do
         sleep 3
 done
 </pre>
+
+
+
 
 ## setp 4:install MAAS
 on maas machine.
@@ -150,9 +160,17 @@ ssh-keygen -f ~/.ssh/id_rsa -N ''
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 ![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
+
+
+
+
+
 ## setp 5:install Juju
 <pre>
 </pre>
+
+
+
 ## setp 6:connect Juju & MAAS
 <pre>
 </pre>
