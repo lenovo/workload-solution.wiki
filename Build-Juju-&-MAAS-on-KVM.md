@@ -110,9 +110,9 @@ vcpus=4
 memory=4096
 disk_size=128
 
-virt-install \
-  --name $vm_name \
-  --vcpus $vcpus \
+virt-install \\
+  --name $vm_name \\
+  --vcpus $vcpus \\
   --cpu host-passthrough \
   --memory $memory \
   --cdrom "$iso_image" \
