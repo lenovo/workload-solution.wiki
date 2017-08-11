@@ -196,7 +196,6 @@ ssh-keygen -f ~/.ssh/id_rsa -N ''
 #you can login the UI with user on page http://localhost:5240/MAAS
 maas createadmin --username=admin --email=admin@example.com
 </pre>
-![](https://docs.ubuntu.com/static/media/maas/nodes-add__2.1_add-node-manually.png)
 
 <p>after image synced.you can add chassis to manage machines(maas-nodes) on the KVM host</p>
 
