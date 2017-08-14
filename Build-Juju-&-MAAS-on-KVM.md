@@ -1,5 +1,5 @@
 # JUJU & MAAS on KVM
-<b>operation on this page is all executed by root.</b>
+<b><u>operation on this page is all executed by root.</u></b>
 <p>.</p>
 <p>.</p>
 
@@ -20,7 +20,7 @@
 <pre>
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
-<p>after finished install you can open the virt manager console with command below:</p>
+<p>after the installation finished, you can open the virt manager console with command below:</p>
 <pre>
 virt-manager
 </pre>
@@ -41,7 +41,7 @@ virt-manager
 ## setp 2:Create & config the network on KVM
 <p>you have to create a network for maas.and the network has to be able to access the internet.</p>
 <p>so, the most simple network is to povide one with NAT type.</p>
-<p>here is the topoloygy of the network.</p>
+<p>here is the topology of the network.</p>
 
 ![network topology](https://github.com/lenovo/workload-solution/blob/master/juju_maas/network_topology.png)
 
@@ -85,9 +85,9 @@ then click Finish
 
 
 
-## setp 3:Create machine for juju maas and baremetal node
+## setp 3:Create machine for juju and maas and baremetal node
 <p>now you can use the shell script to create these machines.</p>
-<p>in these shell. you may need change these 2 parameters on you env.</p>
+<p>in these shell. you may need to change these 2 parameters based on you env.</p>
 
 <pre>
 #the path of OS image you need provide.
@@ -201,6 +201,19 @@ ssh-keygen -f ~/.ssh/id_rsa -N ''
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 
+<p>notice: The first time you execute: "apt-get install -y maas" may be failed. then you can execute "apt-get udpate", then install it again, it will success. But do "apt-get update" before the installation may not helpfull.</p>
+
+
+<p>after you finished the installation.execute below:</p>
+
+<pre>
+root@maas:~# dpkg-reconfigure maas-region-controller
+</pre>
+
+![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/dpkg-reconfiguration.PNG)
+<p>make sure it is the IP of maas. it will used to manage baremetal</p>
+
+
 <p>after image synced.you can add chassis to manage machines(maas-nodes) on the KVM host</p>
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/add_chassis.PNG)
@@ -219,7 +232,7 @@ qemu+ssh://root@192.168.37.1/system
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/commission.png)
 
 <p>when the commission is finished, the state of these nodes will change into "ready"</p>
-<p>now you can deploy it with the OS you like.And it is alse ready to be used by juju.</p>
+<p>now you can deploy it with the OS you like.And it is also ready to be used by juju.</p>
 
 ![](https://github.com/lenovo/workload-solution/blob/master/juju_maas/deploy.png)
 
@@ -236,9 +249,13 @@ qemu+ssh://root@192.168.37.1/system
 
 
 ## setp 5:install Juju
+<p>installation of juju is simple, just type the command below and wait:</p>
 <pre>
+apt-get update -y 
+apt install -y juju
 </pre>
 
+<p>now you have both juju and maas. the next step is to connect them together</p>
 <p>.</p>
 <p>.</p>
 
@@ -251,12 +268,108 @@ qemu+ssh://root@192.168.37.1/system
 
 
 ## setp 6:connect Juju & MAAS
+<p>1.> on juju macine</p>
+
 <pre>
+root@juju:~# mkdir ~/.juju
+root@juju:~# cd
+root@juju:~# touch .juju/maas-clouds.yaml
+
+#put content below into file .juju/maas-clouds.yaml
+root@juju:~# cat maas-clouds.yaml
+clouds:
+    maas-cloud:
+        type: maas
+        auth-types: [oauth1]
+        endpoint: http://192.168.100.4/MAAS
 </pre>
 
-<p>TBD about step5 step6 </p>
+<p>after edit the yaml file. now you can add the maas cloud with the CLI command</p>
 
-<p>or you can ref https://my.oschina.net/u/2328235/blog/1490498</p>
+<pre>
+root@juju:~# juju add-cloud maas-cloud maas-clouds.yaml
+</pre>
 
-<p>I'ill finish it later.</p>
+<p>and verify it with:</p>
+
+<pre>
+root@juju:~# juju clouds
+Cloud        Regions  Default          Type        Description
+aws               14  us-east-1        ec2         Amazon Web Services
+aws-china          1  cn-north-1       ec2         Amazon China
+aws-gov            1  us-gov-west-1    ec2         Amazon (USA Government)
+azure             24  centralus        azure       Microsoft Azure
+azure-china        2  chinaeast        azure       Microsoft Azure China
+cloudsigma         5  hnl              cloudsigma  CloudSigma Cloud
+google             8  us-east1         gce         Google Cloud Platform
+joyent             6  eu-ams-1         joyent      Joyent Cloud
+oracle             5  uscom-central-1  oracle      
+rackspace          6  dfw              rackspace   Rackspace Cloud
+localhost          1  localhost        lxd         LXD Container Hypervisor
+maas-cloud         0                   maas        Metal As A Service
+
+Try 'list-regions <cloud>' to see available regions.
+'show-cloud <cloud>' or 'regions --format yaml <cloud>' can be used to see region endpoints.
+'add-cloud' can add private clouds or private infrastructure.
+Update the known public clouds with 'update-clouds'.
+
+root@juju:~# 
+</pre>
+
+<p>2.> get the maas apikey, the command should executed on maas machine</p>
+
+<pre>
+root@maas:~# maas-region apikey --username=admin
+</pre>
+
+<p>3.> add maas credential into juju</p>
+
+<pre>
+root@juju:~# juju add-credential maas-cloud
+Enter credential name: maas-cloud-creds
+Using auth-type "oauth1".
+Enter maas-oauth:
+</pre>
+
+<p>.</p>
+<p>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+## step 7: usage of juju
+<p>here is some commands you may need</p>
+
+<pre>
+[cloud]
+juju clouds
+juju show-cloud maas-clouds
+
+
+[controller]
+juju bootstrap maas-cloud maas-controller
+juju bootstrap --bootstrap-series=trusty maas-cloud maas-controller
+juju bootstrap --bootstrap-series=xenial maas-cloud maas-controller
+juju bootstrap --config default-series=centos7 maas-cloud maas-controller
+juju bootstrap --bootstrap-series=centos7 --config bootstrap-timeout=900 maas-cloud maas-controller
+juju controllers
+juju destroy-controller maas-controller --destroy-all-models
+juju switch maas-controller
+
+
+[machine]
+juju machines
+juju add-machine
+juju remove-machine 4
+</pre>
+
 
