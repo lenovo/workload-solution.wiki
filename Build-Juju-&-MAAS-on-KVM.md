@@ -1,5 +1,5 @@
 # JUJU & MAAS on KVM
-<b><u>operation on this page is all executed by root.</u></b>
+<b><u>operations on this page are all executed by root.</u></b>
 <p>.</p>
 <p>.</p>
 
@@ -20,7 +20,7 @@
 <pre>
 yum install -y qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer
 </pre>
-<p>after the installation finished, you can open the virt manager console with command below:</p>
+<p>after the installation finished, you can open the virt manager console with command:</p>
 <pre>
 virt-manager
 </pre>
@@ -49,7 +49,7 @@ virt-manager
 <p>on the virt manager console you need to click by the sequence below</p>
 
 <pre>
-Edit --> Conection Details --> Virtual Networks --> add button on the below.
+Edit --> Conection Details --> Virtual Networks --> add button on the bottom.
 </pre>
 ![step of create network](https://github.com/lenovo/workload-solution/blob/master/juju_maas/create_network.png)
 
@@ -201,10 +201,10 @@ ssh-keygen -f ~/.ssh/id_rsa -N ''
 maas createadmin --username=admin --email=admin@example.com
 </pre>
 
-<p>notice: The first time you execute: "apt-get install -y maas" may be failed. then you can execute "apt-get udpate", then install it again, it will success. But do "apt-get update" before the installation may not helpfull.</p>
+<p>notice: The first time you execute: "apt-get install -y maas" may failed. You can execute "apt-get udpate", then install it again, it will success. But do "apt-get update" before the installation may not helpfull.</p>
 
 
-<p>after you finished the installation.execute below:</p>
+<p>after you finished the installation.execute command:</p>
 
 <pre>
 root@maas:~# dpkg-reconfigure maas-region-controller
@@ -347,7 +347,7 @@ Enter maas-oauth:
 
 
 ## step 7: usage of juju
-<p>here is some commands you may need</p>
+<p>here are some commands you may need</p>
 
 <pre>
 [cloud]
