@@ -19,14 +19,14 @@ pip install buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view bui
 pip install buildbot-worker
 </pre>
 
-##create mater
+## create mater
 <pre>
 mv master.cfg.sample master.cfg
 buildbot create-master master_test
 buildbot start master_test
 </pre>
 
-##create worker
+## create worker
 <pre>
 buildbot-worker create-worker worker-test MASTER-HOST:PORT NAME PASSWD
 buildbot-worker start worker
