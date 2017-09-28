@@ -162,10 +162,12 @@ do
                 --vcpus $vcpus \\
                 --cpu host-passthrough \\
                 --memory $memory \\
-                --pxe\\
-                --boot hd \\
-                --disk path=${pool_path}/${vm_name}$i.img,format=qcow2,size=$disk_size,bus=virtio,cache=writeback \\
-                --network network='maas-nat',model=virtio \\
+                --boot network,hd,menu=on \\
+                --disk path=${pool_path}/${vm_name}${i}.img,format=qcow2,size=$disk_size,bus=scsi,cache=writeback \\
+                --disk path=${pool_path}/${vm_name}${i}_1.img,format=qcow2,size=$disk_size,bus=scsi,cache=writeback \\
+                --disk path=${pool_path}/${vm_name}${i}_2.img,format=qcow2,size=$disk_size,bus=scsi,cache=writeback \\
+                --disk path=${pool_path}/${vm_name}${i}_3.img,format=qcow2,size=$disk_size,bus=scsi,cache=writeback \\
+                --network network='maas-nat',model=rtl8139 \\
                 --noautoconsole
         sleep 3
 done
