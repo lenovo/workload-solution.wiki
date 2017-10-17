@@ -2,6 +2,13 @@ this guide is to deploy openstack on maas based on KVM enviroment.
 
 and here is the bundle I used.
 
+before you deploy the bundle. you need make sure the VM you provide based on KVM has 2 disk at least and 2 network interface at least. 
+And also you have to make sure that the maas also have the same number of network interface as much as VM has. 
+And you have to enable the DHCP function of MAAS, so that the maas can  distribute the IP to VM. 
+
+
+
+
 `https://github.com/lenovo/workload-solution/wiki/Use-juju-deploy-OpenStack-on-MAAS`
 
 **step 1.**
