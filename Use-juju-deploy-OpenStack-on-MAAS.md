@@ -57,6 +57,7 @@ and you will get the info like this<br>
 keystone/0*               active    idle   3/lxd/1  192.168.37.142  5000/tcp           Unit is ready
 </pre><br>
 
+**step 2.**<br>
 then you have to use cmd `curl ` to send the resetAPI of keystone to get the unscope token of openstack<br>
 <pre>
 curl -d '{"auth": {"passwordCredentials":{"username":"admin","password":"openstack"}}}' -H 'Content-type: application/json' http://192.168.37.142:5000/v2.0/tokens | python -m json.tool
@@ -92,6 +93,8 @@ and you will get this:
 }
 </pre>
 remember this: **"id": "3988c12bb17f43bfab64cf9782d346f5"** , this is unscope token, and you have to use it on the next step<br><br><br>
+
+**step 3.**<br>
 now you have to use cmd `curl ` to send the resetAPI of keystone to get the scope token of openstack by using the unscope token<br>
 <pre>
 curl -d '{"auth":{"tenantName":"admin","token":{"id":"3988c12bb17f43bfab64cf9782d346f5"}}}' -H 'Content-type: application/json' http://192.168.37.142:5000/v2.0/tokens | python -m json.tool
@@ -258,6 +261,7 @@ you will get this:
 </pre>
 now you get the region name of each endpoint: **RegionOne**<br>
 
+**step 4.**<br>
 now we can config the yaml file to add openstack cloud to Juju:
 <pre>
 mkdir ~/.juju
@@ -274,17 +278,49 @@ clouds:
           endpoint: http://192.168.37.142:5000/v2.0
 </pre>
 
-
-
-
-
-
-
-
-
-
-
-
-
+**step 5.**<br>
+add openstack into Juju clouds
 <pre>
+juju add-cloud myopenstack ./openstack.yaml
+</pre>
+
+**step 6.**<br>
+use the command you can see you have add the openstack into Juju successfully.
+<pre>
+juj uclouds
+</pre>
+<pre>
+Cloud        Regions  Default          Type        Description
+aws               14  us-east-1        ec2         Amazon Web Services
+aws-china          1  cn-north-1       ec2         Amazon China
+aws-gov            1  us-gov-west-1    ec2         Amazon (USA Government)
+azure             26  centralus        azure       Microsoft Azure
+azure-china        2  chinaeast        azure       Microsoft Azure China
+cloudsigma         5  hnl              cloudsigma  CloudSigma Cloud
+google             8  us-east1         gce         Google Cloud Platform
+joyent             6  eu-ams-1         joyent      Joyent Cloud
+oracle             5  uscom-central-1  oracle      
+rackspace          6  dfw              rackspace   Rackspace Cloud
+localhost          1  localhost        lxd         LXD Container Hypervisor
+maas-cloud         0                   maas        Metal As A Service
+myopenstack        1  RegionOne        openstack   Openstack Cloud
+thinkcloud         1  RegionOne        openstack   Openstack Cloud
+</pre>
+
+**step 7.**<br>
+after you have add the openstack successfully. you have to add credential of openstack into juju.
+<pre>
+juju add-credential myopenstack
+</pre>
+<pre>
+Enter credential name: myopenstack
+A credential with that name already exists.
+
+Replace the existing credential? (y/N): y
+Using auth-type "userpass".
+Enter username: admin
+Enter password: 
+Enter tenant-name: admin        
+Enter domain-name: 
+Credentials added for cloud myopenstack.
 </pre>
