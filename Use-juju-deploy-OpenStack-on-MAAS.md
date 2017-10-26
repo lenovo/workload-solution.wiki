@@ -44,7 +44,7 @@ juju deploy $JUJU_REPOSITORY/bundle/openstack-base-50/
 <br>
 
 # connect the juju and openstack.
-firt of all, the default usename and password of openstack deployd on Juju is **admin/openstack** which took me a while to figure it out.
+first of all, the default usename and password of openstack deployd on Juju is **admin/openstack** which took me a while to figure it out.
 
 **step 1.**
 use juju command to find the website of keystone.<br>
