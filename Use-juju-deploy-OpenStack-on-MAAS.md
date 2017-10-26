@@ -29,7 +29,14 @@ charm-pull-source cs:bundle/openstack-base-50
 
 you need to change the bundle.yaml
 
-in bundle.yaml, there is a value of network config is eno2, you need change it into ens4.
+in bundle.yaml, there is a value of network config is eno2, you need change it into ens4.<br>
+
+here's reason why I change the eno2 into ens4:<br>
+_may be it is because the bare metal platform I used are MAAS&KVM._<br>
+_Any time when I start an VM node by MAAS, No matter what type of network interface I choose(virtio, e1000, rtl8139),_<br>
+_when you access the VM node, you always get ens4 instead of eno2. So that's why this step is needed._<br>
+_otherwise, you will faile to deploy this bundle finally._<br>
+
 
 **step 3.**
 
