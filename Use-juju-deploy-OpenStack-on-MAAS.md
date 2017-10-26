@@ -311,7 +311,6 @@ rackspace          6  dfw              rackspace   Rackspace Cloud
 localhost          1  localhost        lxd         LXD Container Hypervisor
 maas-cloud         0                   maas        Metal As A Service
 myopenstack        1  RegionOne        openstack   Openstack Cloud
-thinkcloud         1  RegionOne        openstack   Openstack Cloud
 </pre>
 
 **step 7.**<br>
