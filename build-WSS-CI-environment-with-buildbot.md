@@ -4,8 +4,7 @@ The rest part of them are the same. <br><br>
 
 before we start to list the steps. We should understand some conceptions of the buildbot and what the relations between them first.<br>
 # conceptions of buildbot:
-## master
-## worker
+## master & worker
 ## change_source
 ## schedulers
 ## builders
