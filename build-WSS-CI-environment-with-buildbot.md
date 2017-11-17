@@ -54,6 +54,25 @@ pip install --upgrade pip
 pip install twisted
 pip install buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view buildbot-console_view
 </pre>
+## 2. create folder:
+<pre>
+cd /root
+mkdir workspace
+</pre>
+
+## 3. create master:
+<pre>
+buildbot create-master master_wss
+</pre>
+
+## 4. replace master configfile
+download files from here：<br>
+http://hpcgitlab.labs.lenovo.com/WSS/buildbot.git
+
+## 5. start buildbot master
+<pre>
+buildbot start master_wss
+</pre>
 
 # step of buildbot worker configuration:
 ## 1. installation
@@ -61,3 +80,24 @@ pip install buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view bui
 pip install buildbot-worker
 </pre>
 
+## 2. create folder:
+<pre>
+cd /root
+mkdir workspace
+</pre>
+
+## 3. create worker:
+<pre>
+buildbot-worker create-worker worker-uhm 192.168.0.110:9989 uhm Passw0rd<br>
+buildbot-worker create-worker worker-vx_installer 192.168.0.110:9989 vx_installer Passw0rd<br>
+</pre>
+
+## 4. replace worker configfile
+download files from here：<br>
+http://hpcgitlab.labs.lenovo.com/WSS/buildbot.git
+
+## 5. start buildbot worker
+<pre>
+buildbot-worker start worker-uhm
+buildbot-worker start worker-vx_installer
+</pre>
