@@ -87,9 +87,10 @@ mkdir workspace
 </pre>
 
 ## 3. create worker:
+you need modify the IP parameter below based on you own environment.
 <pre>
-buildbot-worker create-worker worker-uhm 192.168.0.110:9989 uhm Passw0rd<br>
-buildbot-worker create-worker worker-vx_installer 192.168.0.110:9989 vx_installer Passw0rd<br>
+buildbot-worker create-worker worker-uhm 192.168.0.110:9989 uhm Passw0rd
+buildbot-worker create-worker worker-vx_installer 192.168.0.110:9989 vx_installer Passw0rd
 </pre>
 
 ## 4. replace worker configfile
