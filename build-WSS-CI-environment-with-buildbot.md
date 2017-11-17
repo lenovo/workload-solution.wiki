@@ -13,21 +13,33 @@ One master can have many workers. and these workers can do different work at the
 
 ## 2. change_source
 A configuration of master.<br>
+
 This configuration can monitor the source change on the git repo. and triger the schedulers.<br>
 
 ## 3. schedulers
 A configuration of master.<br>
-scheduler defined how to triger builders to do the work.<br>
+
+Scheduler defined how to triger builders to do work.<br>
 e.g.:<br>
 `schedulers.SingleBranchScheduler` will accept the source change as a triger.<br>
 `schedulers.ForceScheduler` will show you a button as a triger.<br>
 
-## 4. builders
-A configuration of master.<br>
+Scheduler has parameter `builderNames` to identify which specify builder will follow this scheduler to do work.<br>
+So, one builder can have many schedulers.<br>
+Different builders can have the same scheduler.<br>
 
 
-## 5. factory
+## 4. factory
 A configuration of master.<br>
+
+The factory defines what the work is.<br>
+it's a set of steps.<br>
+
+## 5. builders
+A configuration of master.<br>
+
+Builder has parameter `factory`  to define which factory this builder should use(which means what the work should be send to worker).<br>
+Builder has parameter `workernames`  to define which worker will receive and execute this work.<br>
 
 
 ## 6. services
