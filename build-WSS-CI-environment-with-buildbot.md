@@ -47,7 +47,17 @@ A configuration of master.<br>
 
 
 # step of buildbot master configuration:
-
+## 1. installation
+<pre>
+yum install -y gcc python-devel python-pip
+pip install --upgrade pip
+pip install twisted
+pip install buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view buildbot-console_view
+</pre>
 
 # step of buildbot worker configuration:
+## 1. installation
+<pre>
+pip install buildbot-worker
+</pre>
 
