@@ -4,3 +4,7 @@ The rest part of them are the same. <br><br>
 
 before we start to list the steps. We should understand some conceptions of the buildbot and what the relations between them first.<br>
 # conceptions of buildbot:
+
+# step of buildbot master configuration
+
+# step of buildbot worker configuration
