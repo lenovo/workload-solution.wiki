@@ -104,7 +104,7 @@ buildbot-worker start worker-vx_installer
 </pre>
 
 ## 6. preinstall packages
-there are some packages you may need install before you execute the CI builder.
+there are some packages you may need install before the first time you execute the CI builder.
 <pre>
 pip install pyyaml
 </pre>
