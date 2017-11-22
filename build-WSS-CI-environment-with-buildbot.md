@@ -91,7 +91,6 @@ vim /etc/rc.local
 #
 # By default this script does nothing.
 
-echo "haha" > /root/hello.txt
 export VIRTUAL_ENV="/usr/"
 buildbot start /root/workspace/master_wss > /root/buildbot_master_start.log
 #exit 0
