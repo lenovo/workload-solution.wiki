@@ -74,6 +74,30 @@ http://hpcgitlab.labs.lenovo.com/WSS/buildbot.git
 buildbot start master_wss
 </pre>
 
+## 6. make the buildbot master auto start on reboot.
+vim /etc/rc.local
+
+<pre>
+#!/bin/sh -e
+#
+# rc.local
+#
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+#
+# In order to enable or disable this script just change the execution
+# bits.
+#
+# By default this script does nothing.
+
+echo "haha" > /root/hello.txt
+export VIRTUAL_ENV="/usr/"
+buildbot start /root/workspace/master_wss > /root/buildbot_master_start.log
+#exit 0
+</pre>
+
+
 # step of buildbot worker configuration:
 ## 1. installation
 <pre>
