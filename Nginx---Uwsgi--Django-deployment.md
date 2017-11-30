@@ -6,8 +6,7 @@ There are three roles in the framework.<br>
 2.  The 2nd(uwsgi) is a middleware between the 1st and the 3rd. it is in charge of imformation exchange between them.<br>
 3.  The 3rd(Django) accept the api request from the uwsgi. it was the part that real deal with the api request and give the response back to the fron end.<br>
 
-
-
+ps:One point that we should notice is that Django can take all these three roles, as well as the uwsgi can also take over the 1st roles. But for getting the most powerful of the framework. we use one software take only one role which is also the area they are most good at.
 
 
 
