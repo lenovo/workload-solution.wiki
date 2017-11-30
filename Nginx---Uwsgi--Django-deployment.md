@@ -11,9 +11,17 @@ ps:One point that we should notice is that Django can take all these three roles
 
 
 # step1. install packages.
+on centos:
 <pre>
 yum install nginx
 yum install uwsgi
 yum install django
 yum install uwsgi-plugin-python
+</pre>
+on ubuntu:
+<pre>
+apt-get install nginx
+apt-get install uwsgi
+apt-get install django
+apt-get install uwsgi-plugin-python
 </pre>
