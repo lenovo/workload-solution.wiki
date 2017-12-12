@@ -155,7 +155,7 @@ vim uwsgi.ini
 [uwsgi]
 daemonize = /var/log/uwsgi.log
 plugins = python
-http-socket = 0.0.0.0:8080
+socket = 0.0.0.0:8080
 chdir = /var/lib/projection/HelloWorld/
 wsgi-file = HelloWorld/wsgi.py  
 master = true  
