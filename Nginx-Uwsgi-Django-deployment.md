@@ -29,8 +29,8 @@ apt-get install -y uwsgi-plugin-python
 # ste2. create a Django project for testing
 <pre>
 cd /var/lib
-mkdir projection
-cd projection
+mkdir project
+cd project
 django-admin startproject HelloWorld
 cd HelloWorld/HelloWorld
 </pre>
@@ -73,12 +73,12 @@ http://127.0.0.1:8000/hello
 # step3. connect the uwsgi and Django for testing.
 ## 1.cmd mode to start uwsgi:
 <pre>
-uwsgi --plugin python --http-socket :8080 --chdir /var/lib/projection/HelloWorld/ --wsgi-file HelloWorld/wsgi.py --master --processes 4 --threads 2
+uwsgi --plugin python --http-socket :8080 --chdir /var/lib/project/HelloWorld/ --wsgi-file HelloWorld/wsgi.py --master --processes 4 --threads 2
 </pre>
 
 ## 2.ini mode to start uwsgi
 <pre>
-cd /var/lib/projection/
+cd /var/lib/project/
 mkdir script
 cd script
 vim uwsgi.ini
@@ -87,7 +87,7 @@ vim uwsgi.ini
 [uwsgi]
 plugins = python
 http-socket = 0.0.0.0:8080
-chdir = /var/lib/projection/HelloWorld/
+chdir = /var/lib/project/HelloWorld/
 wsgi-file = HelloWorld/wsgi.py  
 master = true  
 progress = 2  
@@ -156,7 +156,7 @@ vim uwsgi.ini
 daemonize = /var/log/uwsgi.log
 plugins = python
 socket = 0.0.0.0:8080
-chdir = /var/lib/projection/HelloWorld/
+chdir = /var/lib/project/HelloWorld/
 wsgi-file = HelloWorld/wsgi.py  
 master = true  
 progress = 2  
@@ -179,7 +179,7 @@ server {
             #uwsgi_pass unix:/opt/proj/script/uwsgi.sock;
             uwsgi_pass 127.0.0.1:8080;
             uwsgi_connect_timeout 2;
-            uwsgi_param UWSGI_CHDIR /var/lib/projection/HelloWorld/;
+            uwsgi_param UWSGI_CHDIR /var/lib/project/HelloWorld/;
             uwsgi_param UWSGI_SCRIPT HelloWorld.wsgi;
         }
 
