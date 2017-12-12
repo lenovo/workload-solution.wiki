@@ -22,7 +22,7 @@ on ubuntu:
 <pre>
 apt-get install -y nginx
 apt-get install -y uwsgi
-apt-get install -y django
+apt-get install -y python-django
 apt-get install -y uwsgi-plugin-python
 </pre>
 
