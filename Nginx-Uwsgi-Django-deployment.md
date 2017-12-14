@@ -179,8 +179,6 @@ server {
             #uwsgi_pass unix:/opt/proj/script/uwsgi.sock;
             uwsgi_pass 127.0.0.1:8080;
             uwsgi_connect_timeout 2;
-            uwsgi_param UWSGI_CHDIR /var/lib/project/HelloWorld/;
-            uwsgi_param UWSGI_SCRIPT HelloWorld.wsgi;
         }
 
         error_page 404 /404.html;
