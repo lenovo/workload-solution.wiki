@@ -18,6 +18,8 @@ docker run --name &lt;container name> &lt;image name>             #create and ru
 docker rm  &lt;container name>                                 #delete container
 docker rmi  &lt;image name>                                    #delete image
 
+docker inspect  &lt;container name>                            #output info of the container
+
 docker start &lt;container name>                               #start a container
 docker stop &lt;container name>                                #stop a container
 
