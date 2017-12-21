@@ -25,5 +25,8 @@ docker commit -m &lt;'message'> &lt;container ID> &lt;image name>    #commit the
 docker save -o &lt;image file> &lt;image name>                    #save the image into a image file
 docker load &lt;image file>                                    #load the image from a image file
 
+docker execute &lt;docker name> &lt;command>                      #execute command in docker 
+docker attach -i &lt;docker name>                              #go into the container, then you can use it in interactive mode
+
 </pre>
 
