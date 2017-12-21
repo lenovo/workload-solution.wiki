@@ -13,17 +13,18 @@ apt-get install docker.io
 docker ps -a
 docker images
 
-docker create --name <container name> <image name>
-docker run --name <container name> <image name>
-docker rm  <container name>
-docker rmi  <image name>
+docker create --name &lt;container name> &lt;image name>
+docker run --name &lt;container name> &lt;image name>
+docker rm  &lt;container name>
+docker rmi  &lt;image name>
 
 
-docker start <container name>
-docker stop <container name>
+docker start &lt;container name>
+docker stop &lt;container name>
 
-docker commit -m <'message'> <container ID> <image name>
-docker save -o <image name> <image name>
+docker commit -m &lt;'message'> &lt;container ID> &lt;image name>
+docker save -o &lt;image name> &lt;image name>
+docker load &lt;image name>
 
 </pre>
 
