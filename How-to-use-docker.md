@@ -51,4 +51,6 @@ docker volume create --name test_volume              #create a data volume
 docker volume ls                                     #list data volume
 docker volume inspect test_volume                    #show the info of data volume
 docker volume rm test_volume                         #delete a data volume
+docker create -ti -v &lt;volume name>:&lt;path in container> --name &lt;container name> &lt;image name>      #mount the data volume into the container
+ eg: docker create -ti -v volume1:/volumes/volume1 --name test_container ubuntu
 </pre>
