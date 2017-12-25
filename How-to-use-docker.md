@@ -17,6 +17,8 @@ docker images
 
 docker create --name &lt;container name> &lt;image name>          #create container
 docker run -d --name &lt;container name> &lt;image name>          #create and run the container
+docker rename &lt;container name> &lt;new name>                   #rename a container
+
 docker rm  &lt;container name>                                 #delete container
 docker rmi  &lt;image name>                                    #delete image
 
