@@ -25,7 +25,7 @@ docker stop &lt;container name>                                #stop a container
 
 docker commit -m &lt;'message'> &lt;container ID> &lt;image name>    #commit the changes into the base image to create a new image
 docker save -o &lt;image file> &lt;image name>                    #save the image into a image file
-docker load &lt;image file>                                    #load the image from a image file
+docker load -i &lt;image file>                                 #load the image from a image file
 
 docker execute &lt;docker name> &lt;command>                      #execute command in docker 
 docker attach -i &lt;docker name>                              #go into the container, then you can use it in interactive mode
