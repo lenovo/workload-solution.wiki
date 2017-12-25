@@ -14,7 +14,7 @@ apt-get install docker.io
 docker ps -a
 docker create  -i -t -p80:80 --name &lt;container name> &lt;image name>          #create container
 docker run -d -p80:80 --name &lt;container name> &lt;image name>                 #create and run the container with daemon mode
-docker run -i -t -p80:80 --name &lt;container name> &lt;image name>              #create and run the container with interactive mode
+docker run -i -t -d -p80:80 --name &lt;container name> &lt;image name>              #create and run the container with interactive mode
 docker rename &lt;container name> &lt;new name>                                  #rename a container
 
 docker rm  &lt;container name>                                 #delete container
