@@ -45,3 +45,10 @@ docker tag &lt;image ID> &lt;REPOSITORY:TAG>                          #rename th
 
 </pre>
 
+## Data volume:
+<pre>
+docker volume create --name test_volume              #create a data volume
+docker volume ls                                     #list data volume
+docker volume inspect test_volume                    #show the info of data volume
+docker volume rm test_volume                         #delete a data volume
+</pre>
