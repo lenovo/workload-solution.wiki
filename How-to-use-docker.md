@@ -32,7 +32,7 @@ docker import &lt;container file>                              #import a contain
 
 
 
-docker commit -m &lt;'message'> &lt;container ID> &lt;image name>    #commit the changes into the base image to create a new image
+docker commit -m &lt;'message'> &lt;container ID> &lt;REPOSITORY:TAG>    #commit the changes into the base image to create a new image
 docker save -o &lt;image file> &lt;image ID>                      #save the image into a image file
 docker load -i &lt;image file>                                 #load the image from a image file
 
