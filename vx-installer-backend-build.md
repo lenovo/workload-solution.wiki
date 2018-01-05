@@ -20,7 +20,18 @@ pip install -r /root/requirement.txt
 the requirement.txt file, you can get it from below:<br>
 [http://hpcgitlab.labs.lenovo.com/WSS/wss/tree/vx/backend/requirements.txt](http://hpcgitlab.labs.lenovo.com/WSS/wss/tree/vx/backend/requirements.txt)
 
-# step3 install nginx
+# step3 install mysql
+<pre>
+apt-get install mysql-server
+</pre>
+
+
+
+
+
+
+
+# step install nginx
 <pre>
 apt-get install nginx
 </pre>
