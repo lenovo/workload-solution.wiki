@@ -1,5 +1,8 @@
 ## env:<br>
-ubuntu 16.04
+ubuntu 16.04<br>
+Let's say we have a user in ubuntu named "**lenovo**"<br>
+So, if your username is not "**lenovo**", you should change the username into yours in commands below. 
+
 
 ## step1. Install docker
 <pre>
@@ -14,9 +17,9 @@ gpasswd -a lenovo docker
 
 ## step3. Set the environment variable
 this command set the Path that will be used to build docker<br>
-change the value '/root/workspace' with your own.
+change the value '/home/lenovo/tmp' with your own.
 <pre>
-echo "export export DockerBuildPath='/root/workspace'" >> ~/.bashrc
+echo "export export DockerBuildPath='/home/lenovo/tmp'" >> ~/.bashrc
 </pre>
 
 
