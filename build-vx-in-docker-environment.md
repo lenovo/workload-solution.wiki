@@ -14,6 +14,7 @@ change "lenovo" into you own username
 <pre>
 gpasswd -a lenovo docker
 </pre>
+then, you need to logout the system and then login again before you execute the next step
 
 ## step3. Set the environment variable
 this command set the Path that will be used to build docker<br>
