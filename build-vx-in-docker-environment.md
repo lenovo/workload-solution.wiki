@@ -7,24 +7,26 @@ apt-get install -y docker.io
 </pre>
 
 ## step2. Add user into group docker
+change "lenovo" into you own username
 <pre>
 gpasswd -a lenovo docker
 </pre>
 
 ## step3. Set the environment variable
+this command set the Path that will be used to build docker<br>
+change the value '/root/workspace' with your own.
 <pre>
-##this command set the Path that will be used to build docker.
-#change the value '/root/workspace' with your own.
 echo "export export DockerBuildPath='/root/workspace'" >> ~/.bashrc
+</pre>
 
 
-##this command set the source of 'static' folder. 
-##you don't have to set this variable. only if you want to change the source with your local environment.
-##change the value 'ftp://10.240.217.72/vx/static.tar.gz' with your own.
+this command set the source of 'static' folder. <br>
+you don't have to set this variable. only if you want to change the source with your local environment.<br>
+change the value 'ftp://10.240.217.72/vx/static.tar.gz' with your own.<br>
+<pre>
 echo "export staticFtpPath='ftp://10.240.217.72/vx/static.tar.gz'" >> ~/.bashrc
 or
 echo "export staticFtpPath='http://10.240.217.72/vx/static.tar.gz'" >> ~/.bashrc
-
 </pre>
 
 ## step4. Enable the environment variable
