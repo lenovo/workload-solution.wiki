@@ -6,7 +6,12 @@ ubuntu 16.04
 apt-get install -y docker.io
 </pre>
 
-## step2. Set the environment variable
+## step2. Add user into group docker
+<pre>
+gpasswd -a lenovo docker
+</pre>
+
+## step3. Set the environment variable
 <pre>
 ##this command set the Path that will be used to build docker.
 #change the value '/root/workspace' with your own.
@@ -22,17 +27,17 @@ echo "export staticFtpPath='http://10.240.217.72/vx/static.tar.gz'" >> ~/.bashrc
 
 </pre>
 
-## step3. Enable the environment variable
+## step4. Enable the environment variable
 <pre>
 source ~/.bashrc
 </pre>
 
-## step4. Get the source code
+## step5. Get the source code
 <pre>
 git clone --branch vx git@hpcgitlab.labs.lenovo.com:WSS/wss.git
 </pre>
 
-## step5. Start to build container
+## step6. Start to build container
 <pre>
 cd wss/
 ./DockerStart.sh
