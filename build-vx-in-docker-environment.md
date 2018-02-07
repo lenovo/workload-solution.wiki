@@ -11,8 +11,8 @@ apt-get install -y docker.io
 
 ## step2. Add user into group docker
 change "lenovo" into you own username<br>
-one point we should notice: if the environment is CentOS. then there will not have the group docker.
-in that case. we should add user into group root instead.
+one point we should notice: If the environment is CentOS. then there will not have the group docker.
+in that case. we should add user into group **root** instead.
 <pre>
 gpasswd -a lenovo docker
 </pre>
