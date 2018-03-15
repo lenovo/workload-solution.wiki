@@ -3,7 +3,7 @@ So if you want to build it on the CentOS7. there are only slightly difference be
 The rest part of them are the same. <br><br>
 
 before we start to list the steps. We should understand some conceptions of the buildbot and what the relations between them first.<br>
-# conceptions of buildbot:
+# 0. conceptions of buildbot:
 ## 1. master & worker
 Master and worker are the server and agent of buildbot.<br>
 They can be installed on diferent hosts.<br>
@@ -46,88 +46,74 @@ Builder has parameter `workernames`  to define which worker will receive and exe
 A configuration of master.<br>
 
 
-# step of buildbot master configuration:
-## 1. installation
+
+# 1. env
 <pre>
-yum install -y gcc python-devel python-pip
-pip install --upgrade pip
-pip install twisted
-pip install buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view buildbot-console_view
-</pre>
-## 2. create folder:
-<pre>
-cd /root
-mkdir workspace
+Ubuntu 16.04
 </pre>
 
-## 3. create master:
+# 2. install & config a buildbot master
+## step1. config the system
 <pre>
-buildbot create-master master_wss
+root@localhost:~# echo "10.240.36.25 hpcgitlab.labs.lenovo.com" >> /etc/hosts
+root@localhost:~# sed -i 's/^#.*StrictHostKeyChecking.*ask/    StrictHostKeyChecking no/g' /etc/ssh/ssh_config
 </pre>
 
-## 4. replace master configfile
-download files from here：<br>
-http://hpcgitlab.labs.lenovo.com/WSS/buildbot.git
-
-## 5. start buildbot master
+## step2. install packages needed
 <pre>
-buildbot start master_wss
+root@localhost:~# apt-get install -y gcc python python-dev python-pip python-openssl git
+root@localhost:~# pip install -U pip
+root@localhost:~# pip install virtualenv
 </pre>
 
-## 6. make the buildbot master auto start on reboot.
-vim /etc/rc.local
-
+## step3. create user buildbot
 <pre>
-#!/bin/sh -e
-#
-# rc.local
-#
-# This script is executed at the end of each multiuser runlevel.
-# Make sure that the script will "exit 0" on success or any other
-# value on error.
-#
-# In order to enable or disable this script just change the execution
-# bits.
-#
-# By default this script does nothing.
+root@localhost:~# adduser buildbot
+root@localhost:~# su - buildbot
+	
+buildbot@localhost:~$ ssh-keygen -N '' -f /home/buildbot/.ssh/id_rsa
+buildbot@localhost:~$ cat .ssh/id_rsa.pub 
+#add this ssh-key into gitlab.
+</pre>
 
-export VIRTUAL_ENV="/usr/"
-buildbot start /root/workspace/master_wss > /root/buildbot_master_start.log
-#exit 0
+## step4. create a virtual environment
+<pre>
+buildbot@localhost:~$ mkdir workspace;cd workspace
+	 
+buildbot@localhost:~/workspace$ virtualenv --no-site-packages venv_buildbot
+buildbot@localhost:~/workspace$ source venv_buildbot/bin/activate
+</pre>
+
+## step5. install buildbot
+<pre>
+(venv_buildbot) buildbot@localhost:~/workspace$ pip install virtualenv twisted buildbot buildbot-www buildbot-grid-view buildbot-waterfall_view buildbot-console_view
+(venv_buildbot) buildbot@localhost:~/workspace$ pip install 'buildbot[tls]'
+</pre>
+
+## step6. create & start a buildbot master
+<pre>
+(venv_buildbot) buildbot@localhost:~/workspace$ buildbot create-master buildbot-master
+(venv_buildbot) buildbot@localhost:~/workspace$ git clone git@hpcgitlab.labs.lenovo.com:WSS/buildbot.git
+(venv_buildbot) buildbot@localhost:~/workspace$ cp buildbot/master/* buildbot-master/
+#edit buildbot-master/master.cfg file, and change the value of c['buildbotURL'] = "http://10.243.10.125:8010/" into your own IP value
+	
+(venv_buildbot) buildbot@localhost:~/workspace$ buildbot start  buildbot-master
 </pre>
 
 
-# step of buildbot worker configuration:
-## 1. installation
+# 3. install & config a buildbot worker
+## step1. install buildbot-worker
 <pre>
-pip install buildbot-worker
+(venv_buildbot) buildbot@localhost:~/workspace$ pip install buildbot-worker
 </pre>
 
-## 2. create folder:
+## step2. create & start buildbot workers
 <pre>
-cd /root
-mkdir workspace
-</pre>
+(venv_buildbot) buildbot@localhost:~/workspace$ buildbot-worker create-worker worker-vx 127.0.0.1:9989 vx_installer Passw0rd
+(venv_buildbot) buildbot@localhost:~/workspace$ bbuildbot-worker start worker-vx/
+#edit the ./worker-vx/info/admin and ./worker-vx/info/host if you need. the content in this file will show up in the page. 
 
-## 3. create worker:
-you need modify the IP parameter below based on you own environment.
-<pre>
-buildbot-worker create-worker worker-uhm 192.168.0.110:9989 uhm Passw0rd
-buildbot-worker create-worker worker-vx_installer 192.168.0.110:9989 vx_installer Passw0rd
-</pre>
-
-## 4. replace worker configfile
-download files from here：<br>
-http://hpcgitlab.labs.lenovo.com/WSS/buildbot.git
-
-## 5. start buildbot worker
-<pre>
-buildbot-worker start worker-uhm
-buildbot-worker start worker-vx_installer
-</pre>
-
-## 6. preinstall packages
-there are some packages you may need install before the first time you execute the CI builder.
-<pre>
-pip install pyyaml
+(venv_buildbot) buildbot@localhost:~/workspace$ buildbot-worker create-worker worker-uhm 127.0.0.1:9989 uhm Passw0rd
+(venv_buildbot) buildbot@localhost:~/workspace$ bbuildbot-worker start worker-uhm/
+#edit the ./worker-uhm/info/admin and ./worker-uhm/info/host if you need. the content in this file will show up in the page. 
 </pre>
