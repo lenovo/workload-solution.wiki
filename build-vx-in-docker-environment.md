@@ -22,7 +22,7 @@ then, you need to logout the system and then login again before you execute the 
 this command set the Path that will be used to build docker<br>
 change the value '/home/lenovo/tmp' with your own.
 <pre>
-echo "export export DockerBuildPath='/home/lenovo/tmp'" >> ~/.bashrc
+echo "export DockerBuildPath='/home/lenovo/tmp'" >> ~/.bashrc
 </pre>
 
 
